@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+// filepath: c:\Users\sharo\OneDrive\Desktop\-cafeteria-magica-actividad\index.html
+console.log("cafeteria magica");
+
+let name = prompt("¿Cuál es tu nombre?");
+
+let precio1 = prompt("Ingresa el precio del primer café:");
+let precio2 = prompt("Ingresa el precio del segundo café:");
+
+if (name && name !== "") {
+    console.log("Hola, bienvenido/a " + name + " a la cafeteria magica ");
+} else {
+    console.log("¡Eres mi mejor cliente!");
+}
+
+if (precio1 !== "" && precio2 !== "") {
+    let total = Number(precio1) + Number(precio2);
+    console.log("El total a pagar por los dos cafés es: $" + total);
+} else {
+    console.log("no se puede calcular ");
+}
+    </script>
+</body>
+</html>
